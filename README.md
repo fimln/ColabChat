@@ -4,13 +4,11 @@ Rule-based academic FAQ chatbot that runs entirely inside a single Google Colab 
 
 ## How It Works
 
-1. A rule-based matcher searches the FAQ knowledge base using exact alias match, keyword scoring, and fuzzy scoring
-2. If confidence is high, the matched answer is sent to a local Ollama model for light rewriting into natural Indonesian
-3. If confidence is medium, the chatbot shows clarification candidates for the user to pick from
-4. If confidence is low, the chatbot declines and directs the user to official contact
-5. Every interaction is logged to a JSONL file with sensitive fields (NIM, email) masked
-
-The Ollama model is never allowed to fabricate new academic policy. It only rewrites answers already found in the FAQ.
+1. The user's question is normalized (lowercased, abbreviations expanded, synonyms replaced) and scored against every FAQ entry using exact match, fuzzy ratio, keyword overlap, and intent/phrase bonuses
+2. If the top score is >= 0.82 (high confidence), the FAQ answer is returned directly with the associated contact info. Ollama is not called.
+3. If the top score is >= 0.65 but < 0.82 (medium confidence), the top 3 candidate topics are listed and the user is asked to rephrase. Ollama is not called.
+4. If the top score is < 0.65 (low confidence), the question is forwarded to Ollama with a general academic fallback prompt that allows cautious answers outside the FAQ
+5. Every interaction is logged to a JSONL file with long numbers and email addresses masked before writing
 
 ## Requirements
 
@@ -44,22 +42,24 @@ All constants are defined in Cell 1 (code cell):
 | `HIGH_CONFIDENCE` | `0.82` | Threshold for direct answer route |
 | `MEDIUM_CONFIDENCE` | `0.65` | Threshold for clarification route |
 | `GRADIO_PORT` | `7860` | Local port for the Gradio UI |
-| `OLLAMA_TIMEOUT_SECONDS` | `15` | Max wait time per Ollama request |
+| `OLLAMA_TIMEOUT_SECONDS` | `120` | Max wait time per Ollama request |
 | `LOG_PATH` | `colabchat_logs.jsonl` | Path for the interaction log |
 
 ## Matching Algorithm
 
-The matcher scores each FAQ entry with:
+If the normalized query matches a question or alias exactly, the score is 1.0. Otherwise:
 
 ```
-combined_score = max(exact_score, 0.55 * fuzzy_score + 0.45 * keyword_score)
+base_score    = 0.55 * fuzzy_score + 0.45 * keyword_score
+combined_score = min(base_score + intent_bonus + phrase_bonus, 0.99)
 ```
 
-- **Exact score**: 1.0 if the query matches a question or alias exactly after normalization
-- **Fuzzy score**: `difflib.SequenceMatcher` ratio between query and candidate text
-- **Keyword score**: fraction of the FAQ's keywords present in the query
+- **Fuzzy score**: `difflib.SequenceMatcher` ratio between the query and the best-matching candidate text (question or any alias)
+- **Keyword score**: fraction of the FAQ entry's keywords present in the query
+- **Intent bonus**: up to +0.25, added when the query contains a topic keyword (e.g., `krs`, `cuti`, `tesis`) and the FAQ ID is in that topic's priority list
+- **Phrase bonus**: up to +0.35, added when the query contains a specific multi-term phrase that maps to a particular FAQ ID (e.g., `isi krs`, `daftar yudisium`, `aktif kembali cuti`)
 
-The top 3 candidates are returned. Only the highest-scoring one is used for the response route.
+The top 3 candidates are returned. Only the highest-scoring one determines the response route.
 
 ## FAQ Knowledge Base
 
@@ -91,8 +91,8 @@ Each interaction is appended to `colabchat_logs.jsonl` as one JSON object per li
   "user_question_masked": "bagaimana cara isi krs",
   "matched_faq_id": "krs_001",
   "confidence": 1.0,
-  "route": "high",
-  "ollama_used": true,
+  "route": "high_confidence",
+  "ollama_used": false,
   "latency_ms": 1240
 }
 ```
@@ -128,4 +128,4 @@ Numbers with 6 or more digits and email addresses are masked before logging.
 
 - The Colab runtime is not persistent. All data including logs is lost when the runtime disconnects unless you mount Google Drive or copy files out manually.
 - The Cloudflare Quick Tunnel URL changes on every runtime restart. For a stable URL, use a named Cloudflare Tunnel with a registered hostname.
-- The Ollama model runs on CPU in Colab free tier, which makes rewriting slower. Switching to a GPU runtime reduces latency.
+- The Ollama model runs on CPU in Colab free tier, which makes general fallback responses slower. Switching to a GPU runtime reduces latency.
