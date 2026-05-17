@@ -1,0 +1,711 @@
+[
+  {
+    "id": "dokumen_akademik_001",
+    "category": "Dokumen Akademik",
+    "question": "Di mana saya bisa melihat panduan akademik Pascasarjana UGM?",
+    "aliases": [
+      "panduan akademik pascasarjana ugm",
+      "dokumen akademik sps ugm",
+      "panduan akademik s2 sps ugm",
+      "panduan akademik s3 sps ugm",
+      "sop akademik pascasarjana ugm"
+    ],
+    "keywords": [
+      "panduan",
+      "akademik",
+      "dokumen",
+      "sps",
+      "pascasarjana",
+      "s2",
+      "s3",
+      "sop"
+    ],
+    "answer": "Panduan akademik Pascasarjana UGM dapat dilihat melalui laman Panduan Kegiatan Akademik Sekolah Pascasarjana UGM. Laman tersebut memuat panduan penulisan tesis, panduan penulisan disertasi, panduan akademik S2, panduan akademik S3, dan SOP akademik KBM. Untuk ketentuan yang paling resmi, mahasiswa tetap perlu mengikuti dokumen akademik terbaru yang berlaku di program studi masing masing.",
+    "contact": "Sekolah Pascasarjana UGM atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Panduan Kegiatan Akademik Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/panduan-kegiatan-akademik/"
+  },
+  {
+    "id": "kontak_akademik_001",
+    "category": "Kontak Akademik",
+    "question": "Bagaimana cara menghubungi Sekolah Pascasarjana UGM?",
+    "aliases": [
+      "kontak sps ugm",
+      "email pascasarjana ugm",
+      "nomor telepon sekolah pascasarjana ugm",
+      "alamat sps ugm",
+      "hubungi akademik pascasarjana ugm"
+    ],
+    "keywords": [
+      "kontak",
+      "email",
+      "telepon",
+      "alamat",
+      "sps",
+      "akademik"
+    ],
+    "answer": "Kontak Sekolah Pascasarjana UGM tercantum pada laman resmi SPs UGM. Alamat SPs UGM berada di Jl. Teknika Utara, Pogung, Sinduadi, Mlati, Sleman, Yogyakarta 55284. Kontak telepon yang tercantum adalah 0274 544975 dan 0274 564239. Email yang tercantum adalah sps@ugm.ac.id. Untuk urusan akademik yang spesifik, mahasiswa sebaiknya juga menghubungi pengelola program studi.",
+    "contact": "sps@ugm.ac.id",
+    "updated_at": "2026-05-15",
+    "source": "Informasi Secara Berkala Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/informasi-secara-berkala/"
+  },
+  {
+    "id": "kalender_akademik_001",
+    "category": "Kalender Akademik",
+    "question": "Di mana melihat kalender akademik Pascasarjana UGM?",
+    "aliases": [
+      "kalender akademik pascasarjana ugm",
+      "jadwal akademik sps ugm",
+      "kalender s2 ugm",
+      "kalender s3 ugm",
+      "jadwal semester pascasarjana ugm"
+    ],
+    "keywords": [
+      "kalender",
+      "jadwal",
+      "semester",
+      "akademik",
+      "pascasarjana"
+    ],
+    "answer": "Kalender akademik Pascasarjana UGM dapat dilihat melalui laman akademik UGM atau laman akademik SPs UGM. Kalender akademik biasanya memuat periode heregistrasi, pembayaran, KRS, kuliah, ujian, yudisium, dan wisuda. Karena tanggal dapat berubah setiap tahun akademik, mahasiswa perlu mengecek kalender akademik terbaru.",
+    "contact": "Direktorat Pendidikan dan Pengajaran UGM atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Kalender Akademik UGM dan SPs UGM",
+    "source_url": "https://akademik.ugm.ac.id/kalender-akademik-t-a-2025-2026/"
+  },
+  {
+    "id": "krs_001",
+    "category": "KRS",
+    "question": "Bagaimana ketentuan KRS untuk mahasiswa Pascasarjana UGM?",
+    "aliases": [
+      "cara isi krs",
+      "isi krs",
+      "input krs",
+      "cara isi krs pascasarjana ugm",
+      "pengisian krs s2 ugm",
+      "pengisian krs s3 ugm",
+      "krs simaster pascasarjana",
+      "kapan isi krs pascasarjana ugm"
+    ],
+    "keywords": [
+      "krs",
+      "rencana",
+      "studi",
+      "simaster",
+      "semester",
+      "mata",
+      "kuliah"
+    ],
+    "answer": "Mahasiswa wajib menyusun rencana studi dengan mengisi KRS pada awal semester. Pengisian KRS perlu dilakukan dengan berkonsultasi dan memperoleh persetujuan dari dosen pembimbing akademik atau pengelola program studi. Untuk mahasiswa program magister, magister terapan, doktor, dan doktor terapan, jumlah SKS maksimal pada semester berikutnya ditentukan oleh masing masing program studi.",
+    "contact": "Dosen pembimbing akademik atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "perubahan_krs_001",
+    "category": "KRS",
+    "question": "Apakah mahasiswa bisa mengubah atau membatalkan KRS?",
+    "aliases": [
+      "ubah krs",
+      "batal krs",
+      "perubahan krs ugm",
+      "pembatalan rencana studi",
+      "revisi krs pascasarjana"
+    ],
+    "keywords": [
+      "ubah",
+      "batal",
+      "perubahan",
+      "pembatalan",
+      "krs",
+      "rencana",
+      "studi"
+    ],
+    "answer": "Mahasiswa dapat melakukan perubahan atau pembatalan rencana studi sesuai ketentuan akademik yang berlaku. Proses, periode, dan persetujuan teknis mengikuti aturan universitas serta kebijakan program studi. Mahasiswa sebaiknya mengecek jadwal akademik terbaru dan menghubungi pengelola program studi sebelum batas waktu berakhir.",
+    "contact": "Pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "masa_studi_001",
+    "category": "Masa Studi",
+    "question": "Berapa lama masa studi program magister dan doktor di UGM?",
+    "aliases": [
+      "masa studi s2 ugm",
+      "masa studi s3 ugm",
+      "batas studi magister ugm",
+      "batas studi doktor ugm",
+      "maksimal kuliah pascasarjana ugm"
+    ],
+    "keywords": [
+      "masa",
+      "studi",
+      "s2",
+      "s3",
+      "magister",
+      "doktor",
+      "batas",
+      "maksimal"
+    ],
+    "answer": "Masa studi paling lama untuk program magister dan magister terapan adalah 4 tahun. Masa studi paling lama untuk program doktor dan doktor terapan adalah 6 tahun. Ketentuan teknis, evaluasi kemajuan studi, dan perpanjangan studi dapat mengikuti aturan tambahan dari fakultas, sekolah, atau program studi.",
+    "contact": "Pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "evaluasi_magister_001",
+    "category": "Evaluasi Studi",
+    "question": "Bagaimana evaluasi kemajuan belajar mahasiswa magister UGM?",
+    "aliases": [
+      "evaluasi studi s2 ugm",
+      "evaluasi magister ugm",
+      "syarat lanjut studi s2 ugm",
+      "ipk minimal s2 ugm",
+      "sks minimal magister ugm"
+    ],
+    "keywords": [
+      "evaluasi",
+      "magister",
+      "s2",
+      "ipk",
+      "sks",
+      "studi"
+    ],
+    "answer": "Evaluasi kemajuan belajar program magister dan magister terapan mencakup evaluasi tahap awal dan tahap akhir. Pada tahap awal, mahasiswa dievaluasi berdasarkan capaian SKS dan IPK dalam dua semester pertama. Jika belum memenuhi ketentuan, mahasiswa dapat diberi satu semester tambahan sesuai ketetapan fakultas, sekolah, atau departemen. Untuk kasus pribadi, mahasiswa perlu berkonsultasi dengan program studi.",
+    "contact": "Pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "evaluasi_doktor_001",
+    "category": "Evaluasi Studi",
+    "question": "Bagaimana evaluasi kemajuan belajar mahasiswa doktor UGM?",
+    "aliases": [
+      "evaluasi studi s3 ugm",
+      "evaluasi doktor ugm",
+      "syarat lanjut studi s3 ugm",
+      "ipk minimal s3 ugm",
+      "sks minimal doktor ugm"
+    ],
+    "keywords": [
+      "evaluasi",
+      "doktor",
+      "s3",
+      "ipk",
+      "sks",
+      "studi"
+    ],
+    "answer": "Evaluasi kemajuan belajar program doktor dan doktor terapan dilakukan menurut ketentuan universitas dan program studi. Pada tahap awal, mahasiswa dinilai berdasarkan capaian mata kuliah atau kegiatan lain yang dapat disetarakan serta IPK. Untuk status kemajuan studi individual, mahasiswa perlu mengecek SIMASTER dan berkonsultasi dengan promotor atau pengelola program studi.",
+    "contact": "Promotor atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "cuti_001",
+    "category": "Cuti Akademik",
+    "question": "Apa ketentuan cuti akademik untuk mahasiswa Pascasarjana UGM?",
+    "aliases": [
+      "cuti akademik pascasarjana ugm",
+      "syarat cuti s2 ugm",
+      "syarat cuti s3 ugm",
+      "cara cuti kuliah ugm",
+      "cuti akademik lewat simaster"
+    ],
+    "keywords": [
+      "cuti",
+      "akademik",
+      "s2",
+      "s3",
+      "simaster",
+      "semester",
+      "ipk",
+      "sks"
+    ],
+    "answer": "Mahasiswa program magister, magister terapan, doktor, dan doktor terapan dapat mengajukan cuti akademik jika telah menempuh 1 semester, memenuhi minimal 12 SKS, dan memiliki IPK minimal 3.00. Cuti akademik dapat diambil secara berturut turut atau terpisah paling banyak 2 semester. Permohonan cuti diajukan kepada Dekan setelah mendapat persetujuan dari ketua program studi atau departemen. Mahasiswa perlu mengikuti periode dan alur pengajuan yang berlaku di SIMASTER.",
+    "contact": "Pengelola program studi atau Sub Bagian Akademik",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "cuti_batas_001",
+    "category": "Cuti Akademik",
+    "question": "Kapan batas pengajuan cuti akademik Pascasarjana UGM?",
+    "aliases": [
+      "batas cuti ugm",
+      "deadline cuti akademik ugm",
+      "kapan mengajukan cuti s2 ugm",
+      "kapan mengajukan cuti s3 ugm",
+      "batas pengajuan cuti pascasarjana"
+    ],
+    "keywords": [
+      "batas",
+      "deadline",
+      "cuti",
+      "pengajuan",
+      "pembayaran",
+      "semester"
+    ],
+    "answer": "Permohonan cuti akademik diajukan paling lambat 7 hari setelah penutupan periode pembayaran pada semester berjalan. Karena tanggal pembayaran dan kalender akademik dapat berubah setiap tahun, mahasiswa perlu mengecek kalender akademik terbaru dan pengumuman resmi dari program studi.",
+    "contact": "Pengelola program studi atau Sub Bagian Akademik",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "cuti_larangan_001",
+    "category": "Cuti Akademik",
+    "question": "Siapa yang tidak diperkenankan mengajukan cuti akademik?",
+    "aliases": [
+      "tidak boleh cuti akademik",
+      "larangan cuti ugm",
+      "cuti saat perpanjangan studi",
+      "cuti penerima beasiswa",
+      "cuti saat tugas akhir"
+    ],
+    "keywords": [
+      "cuti",
+      "larangan",
+      "perpanjangan",
+      "beasiswa",
+      "tugas",
+      "akhir"
+    ],
+    "answer": "Mahasiswa yang sudah mendapatkan perpanjangan studi tidak diperkenankan mengajukan cuti akademik. Mahasiswa penerima beasiswa juga tidak diperkenankan mengajukan cuti kecuali telah mendapat izin dari pemberi beasiswa. Beberapa unit juga menerapkan ketentuan bahwa cuti tidak diajukan saat mahasiswa sedang dalam penyelesaian tugas akhir. Untuk kepastian kasus pribadi, mahasiswa perlu menghubungi program studi.",
+    "contact": "Pengelola program studi atau pemberi beasiswa",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "aktif_kembali_001",
+    "category": "Cuti Akademik",
+    "question": "Bagaimana cara aktif kembali setelah cuti akademik?",
+    "aliases": [
+      "aktif kembali setelah cuti",
+      "herregistrasi setelah cuti",
+      "masuk kuliah lagi setelah cuti",
+      "aktif kuliah kembali ugm",
+      "selesai cuti akademik"
+    ],
+    "keywords": [
+      "aktif",
+      "kembali",
+      "herregistrasi",
+      "cuti",
+      "semester",
+      "ukt"
+    ],
+    "answer": "Mahasiswa wajib mengajukan permohonan aktif kembali paling lambat 1 bulan sebelum kegiatan akademik semester dimulai. Setelah permohonan aktif kembali disetujui, mahasiswa perlu melakukan herregistrasi dan memenuhi kewajiban pembayaran UKT sesuai ketentuan yang berlaku.",
+    "contact": "Pengelola program studi atau Sub Bagian Akademik",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "heregistrasi_001",
+    "category": "Heregistrasi",
+    "question": "Apa akibat jika mahasiswa tidak melakukan heregistrasi?",
+    "aliases": [
+      "tidak heregistrasi ugm",
+      "lupa daftar ulang ugm",
+      "tidak membayar ukt semester",
+      "tidak aktif kuliah ugm",
+      "tidak registrasi ulang"
+    ],
+    "keywords": [
+      "heregistrasi",
+      "daftar",
+      "ulang",
+      "ukt",
+      "status",
+      "aktif"
+    ],
+    "answer": "Mahasiswa yang tidak melakukan heregistrasi dan tidak mendapatkan izin cuti dapat terkena konsekuensi status akademik sesuai ketentuan universitas. Untuk program magister, ketidakhadiran administratif selama 2 semester berturut turut tanpa keterangan dapat berakibat dianggap mengundurkan diri. Untuk program doktor, ketentuan semester tanpa keterangan mengikuti aturan universitas yang berlaku. Segera hubungi program studi jika ada kendala heregistrasi.",
+    "contact": "Pengelola program studi atau Direktorat Pendidikan dan Pengajaran UGM",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "perkuliahan_001",
+    "category": "Perkuliahan",
+    "question": "Bagaimana pelaksanaan perkuliahan di Sekolah Pascasarjana UGM?",
+    "aliases": [
+      "pelaksanaan perkuliahan sps ugm",
+      "kuliah pascasarjana ugm",
+      "aturan kuliah sps ugm",
+      "prosedur perkuliahan pascasarjana",
+      "rpkps sps ugm"
+    ],
+    "keywords": [
+      "kuliah",
+      "perkuliahan",
+      "rpkps",
+      "kelas",
+      "dosen",
+      "sps"
+    ],
+    "answer": "Pelaksanaan perkuliahan SPs UGM mengikuti prosedur akademik yang berlaku untuk Program Magister dan Doktor. Kuliah dilaksanakan berdasarkan Rencana Pembelajaran Kegiatan Perkuliahan Semester atau RPKPS. Program studi menginformasikan jadwal perkuliahan kepada dosen dan mahasiswa sesuai persiapan akademik yang berlaku.",
+    "contact": "Pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Prosedur Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Prosedur-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "presensi_001",
+    "category": "Perkuliahan",
+    "question": "Apakah presensi perkuliahan dicatat di SPs UGM?",
+    "aliases": [
+      "presensi kuliah sps ugm",
+      "absensi pascasarjana ugm",
+      "kehadiran kuliah sps",
+      "daftar hadir kuliah ugm",
+      "minimal hadir kuliah"
+    ],
+    "keywords": [
+      "presensi",
+      "absensi",
+      "kehadiran",
+      "kuliah",
+      "mahasiswa",
+      "dosen"
+    ],
+    "answer": "Presensi dosen dan mahasiswa termasuk bagian dari administrasi pelaksanaan perkuliahan. Dokumen prosedur SPs UGM juga memuat formulir presensi dan evaluasi pelaksanaan perkuliahan. Untuk batas presensi yang dipakai pada mata kuliah tertentu, mahasiswa perlu mengikuti aturan program studi dan dosen pengampu.",
+    "contact": "Dosen pengampu atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Prosedur Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Prosedur-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "ujian_001",
+    "category": "Ujian",
+    "question": "Bagaimana pelaksanaan UTS dan UAS di SPs UGM?",
+    "aliases": [
+      "uts pascasarjana ugm",
+      "uas pascasarjana ugm",
+      "ujian semester sps ugm",
+      "jadwal uts sps ugm",
+      "jadwal uas sps ugm"
+    ],
+    "keywords": [
+      "uts",
+      "uas",
+      "ujian",
+      "semester",
+      "jadwal",
+      "akademik"
+    ],
+    "answer": "Pelaksanaan ujian tengah semester dan ujian akhir semester mengikuti prosedur akademik SPs UGM dan kalender akademik yang berlaku. Jadwal detail ujian dapat ditetapkan oleh program studi atau dosen pengampu. Mahasiswa perlu mengecek pengumuman resmi program studi dan kalender akademik terbaru.",
+    "contact": "Dosen pengampu atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Prosedur Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Prosedur-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "tesis_001",
+    "category": "Tesis",
+    "question": "Di mana melihat panduan penulisan tesis SPs UGM?",
+    "aliases": [
+      "panduan tesis sps ugm",
+      "format tesis pascasarjana ugm",
+      "penulisan tesis ugm",
+      "template tesis sps ugm",
+      "aturan tesis s2 ugm"
+    ],
+    "keywords": [
+      "tesis",
+      "panduan",
+      "penulisan",
+      "format",
+      "s2",
+      "magister"
+    ],
+    "answer": "Panduan penulisan tesis SPs UGM tersedia pada laman Panduan Kegiatan Akademik Sekolah Pascasarjana UGM. Mahasiswa perlu mengikuti panduan penulisan yang berlaku dan menyesuaikannya dengan ketentuan program studi. Jika ada perbedaan teknis, mahasiswa sebaiknya mengikuti arahan pembimbing dan program studi.",
+    "contact": "Pembimbing tesis atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Panduan Kegiatan Akademik Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/panduan-kegiatan-akademik/"
+  },
+  {
+    "id": "disertasi_001",
+    "category": "Disertasi",
+    "question": "Di mana melihat panduan penulisan disertasi SPs UGM?",
+    "aliases": [
+      "panduan disertasi sps ugm",
+      "format disertasi ugm",
+      "penulisan disertasi pascasarjana ugm",
+      "aturan disertasi s3 ugm",
+      "template disertasi ugm"
+    ],
+    "keywords": [
+      "disertasi",
+      "panduan",
+      "penulisan",
+      "format",
+      "s3",
+      "doktor"
+    ],
+    "answer": "Panduan penulisan disertasi SPs UGM tersedia pada laman Panduan Kegiatan Akademik Sekolah Pascasarjana UGM. Disertasi disusun berdasarkan hasil penelitian di bawah bimbingan tim promotor dan mengikuti format penulisan yang berlaku. Mahasiswa program doktor perlu mengikuti arahan promotor, program studi, dan panduan akademik terbaru.",
+    "contact": "Promotor atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Panduan Kegiatan Akademik Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/panduan-kegiatan-akademik/"
+  },
+  {
+    "id": "tugas_akhir_001",
+    "category": "Tugas Akhir",
+    "question": "Apa bentuk tugas akhir mahasiswa magister UGM?",
+    "aliases": [
+      "tugas akhir s2 ugm",
+      "tesis atau proyek s2 ugm",
+      "bentuk tugas akhir magister ugm",
+      "prototipe magister ugm",
+      "syarat lulus s2 ugm"
+    ],
+    "keywords": [
+      "tugas",
+      "akhir",
+      "magister",
+      "tesis",
+      "prototipe",
+      "proyek"
+    ],
+    "answer": "Tugas akhir pada program magister dan magister terapan dapat disusun dalam bentuk tesis, prototipe, proyek, atau bentuk tugas akhir lain yang sejenis sesuai panduan tertulis program studi. Ketentuan teknis topik, pembimbingan, ujian, dan format naskah ditetapkan oleh program studi.",
+    "contact": "Pembimbing atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "yudisium_001",
+    "category": "Yudisium",
+    "question": "Bagaimana alur yudisium di Sekolah Pascasarjana UGM?",
+    "aliases": [
+      "cara daftar yudisium sps ugm",
+      "syarat yudisium pascasarjana ugm",
+      "yudisium s2 ugm",
+      "yudisium s3 ugm",
+      "alur yudisium sps"
+    ],
+    "keywords": [
+      "yudisium",
+      "daftar",
+      "syarat",
+      "wisuda",
+      "tesis",
+      "disertasi"
+    ],
+    "answer": "Alur yudisium SPs UGM meliputi pengecekan persyaratan dan jadwal yudisium melalui web SPs UGM, pemenuhan dokumen administrasi, pengisian biodata mahasiswa pada menu akademik yudisium atau wisuda, pengisian exit survey, pendaftaran yudisium, dan proses verifikasi oleh fakultas serta Direktorat Pendidikan dan Pengajaran. Mahasiswa perlu mengikuti jadwal yudisium dan instruksi terbaru dari program studi.",
+    "contact": "Sub Bagian Akademik SPs UGM atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Instruksi Kerja Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Instruksi-Kerja-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "wisuda_001",
+    "category": "Wisuda",
+    "question": "Bagaimana alur pendaftaran wisuda Pascasarjana UGM?",
+    "aliases": [
+      "daftar wisuda pascasarjana ugm",
+      "pendaftaran wisuda sps ugm",
+      "wisuda s2 ugm",
+      "wisuda s3 ugm",
+      "formulir peminjaman toga"
+    ],
+    "keywords": [
+      "wisuda",
+      "daftar",
+      "toga",
+      "yudisium",
+      "biodata"
+    ],
+    "answer": "Setelah proses yudisium dan verifikasi terpenuhi, mahasiswa melakukan pendaftaran wisuda sesuai alur akademik yang berlaku. Pada instruksi kerja SPs UGM, mahasiswa juga diarahkan untuk mendaftar wisuda dan mengakses formulir peminjaman toga. Jadwal wisuda mengikuti kalender akademik UGM dan pengumuman resmi.",
+    "contact": "Sub Bagian Akademik SPs UGM atau Direktorat Pendidikan dan Pengajaran UGM",
+    "updated_at": "2026-05-15",
+    "source": "Instruksi Kerja Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Instruksi-Kerja-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "biodata_wisuda_001",
+    "category": "Yudisium dan Wisuda",
+    "question": "Apa yang perlu diperhatikan saat mengisi biodata yudisium atau wisuda?",
+    "aliases": [
+      "biodata yudisium wisuda",
+      "isi biodata wisuda ugm",
+      "judul tesis saat yudisium",
+      "penulisan nama yudisium",
+      "data wisuda sps ugm"
+    ],
+    "keywords": [
+      "biodata",
+      "wisuda",
+      "yudisium",
+      "nama",
+      "judul",
+      "tesis",
+      "disertasi"
+    ],
+    "answer": "Mahasiswa perlu mengisi biodata pada menu akademik yudisium atau wisuda sesuai instruksi yang berlaku. Penulisan nama, tempat lahir, dan judul tesis atau disertasi tidak boleh ditulis dengan huruf besar semua. Data harus dicek dengan teliti karena akan digunakan dalam proses administrasi kelulusan dan wisuda.",
+    "contact": "Sub Bagian Akademik SPs UGM atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Instruksi Kerja Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Instruksi-Kerja-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "bebas_spp_001",
+    "category": "Yudisium",
+    "question": "Bagaimana memperoleh keterangan lunas SPP atau UKT untuk yudisium?",
+    "aliases": [
+      "surat lunas spp yudisium",
+      "bebas spp sps ugm",
+      "lunas ukt yudisium",
+      "syarat lunas spp wisuda",
+      "surat keterangan lunas ukt"
+    ],
+    "keywords": [
+      "lunas",
+      "spp",
+      "ukt",
+      "yudisium",
+      "wisuda",
+      "surat"
+    ],
+    "answer": "Untuk proses yudisium, mahasiswa perlu memenuhi persyaratan administrasi termasuk keterangan lunas SPP atau UKT jika diminta. Instruksi kerja SPs UGM menyebut permohonan surat keterangan lunas SPP sebagai bagian dari persyaratan yudisium. Mahasiswa perlu mengikuti tautan dan prosedur terbaru yang diumumkan oleh SPs UGM atau program studi.",
+    "contact": "Sub Bagian Akademik SPs UGM atau bagian keuangan terkait",
+    "updated_at": "2026-05-15",
+    "source": "Instruksi Kerja Sekolah Pascasarjana UGM",
+    "source_url": "https://pasca.ugm.ac.id/wp-content/uploads/sites/38/2023/02/Instruksi-Kerja-Sekolah-Pascasarjana.pdf"
+  },
+  {
+    "id": "simaster_001",
+    "category": "SIMASTER",
+    "question": "Untuk apa SIMASTER digunakan oleh mahasiswa Pascasarjana UGM?",
+    "aliases": [
+      "fungsi simaster ugm",
+      "simaster pascasarjana",
+      "student simaster ugm",
+      "akun simaster ugm",
+      "layanan akademik simaster"
+    ],
+    "keywords": [
+      "simaster",
+      "akun",
+      "akademik",
+      "mahasiswa",
+      "layanan"
+    ],
+    "answer": "SIMASTER digunakan untuk berbagai layanan akademik mahasiswa, termasuk proses akademik yang disediakan oleh universitas dan program studi. Beberapa layanan seperti pengajuan cuti akademik atau proses aktif kembali dapat dilakukan melalui akun SIMASTER sesuai ketentuan yang berlaku. Jika ada kendala akses, mahasiswa perlu menghubungi unit layanan terkait atau pengelola program studi.",
+    "contact": "Pengelola program studi atau layanan TIK UGM",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 dan informasi akademik UGM",
+    "source_url": "https://student.simaster.ugm.ac.id"
+  },
+  {
+    "id": "pembayaran_001",
+    "category": "Pembayaran",
+    "question": "Bagaimana ketentuan pembayaran UKT Pascasarjana UGM?",
+    "aliases": [
+      "pembayaran ukt pascasarjana ugm",
+      "bayar ukt s2 ugm",
+      "bayar ukt s3 ugm",
+      "biaya kuliah pascasarjana ugm",
+      "batas pembayaran ukt ugm"
+    ],
+    "keywords": [
+      "ukt",
+      "pembayaran",
+      "biaya",
+      "semester",
+      "heregistrasi"
+    ],
+    "answer": "Pembayaran UKT mengikuti periode pembayaran pada kalender akademik UGM. Pembayaran biasanya menjadi bagian dari proses heregistrasi semester. Jika mahasiswa sedang cuti akademik yang disetujui, ketentuan pembayaran mengikuti aturan cuti yang berlaku. Untuk nominal dan tagihan individual, mahasiswa perlu mengecek SIMASTER.",
+    "contact": "Bagian keuangan terkait atau Direktorat Pendidikan dan Pengajaran UGM",
+    "updated_at": "2026-05-15",
+    "source": "Kalender Akademik UGM dan Peraturan Rektor UGM Nomor 23 Tahun 2024",
+    "source_url": "https://akademik.ugm.ac.id/kalender-akademik-t-a-2025-2026/"
+  },
+  {
+    "id": "admisi_001",
+    "category": "Admisi",
+    "question": "Kapan penerimaan mahasiswa baru Pascasarjana UGM dilakukan?",
+    "aliases": [
+      "pendaftaran s2 ugm",
+      "pendaftaran s3 ugm",
+      "admisi pascasarjana ugm",
+      "penerimaan mahasiswa baru pascasarjana ugm",
+      "seleksi magister doktor ugm"
+    ],
+    "keywords": [
+      "admisi",
+      "pendaftaran",
+      "seleksi",
+      "mahasiswa",
+      "baru",
+      "magister",
+      "doktor"
+    ],
+    "answer": "Penerimaan mahasiswa program magister, doktor, magister terapan, dan doktor terapan UGM dapat dilakukan pada semester gasal dan semester genap melalui jalur penerimaan mahasiswa secara mandiri. Persyaratan, jadwal, dan prosedur pendaftaran mengikuti ketentuan admisi UGM terbaru.",
+    "contact": "Unit admisi UGM atau pengelola program studi",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "rpl_001",
+    "category": "Rekognisi Pembelajaran Lampau",
+    "question": "Apakah UGM memiliki rekognisi pembelajaran lampau untuk program pascasarjana?",
+    "aliases": [
+      "rpl ugm pascasarjana",
+      "rekognisi pembelajaran lampau ugm",
+      "pengakuan pengalaman kerja ugm",
+      "rpl magister ugm",
+      "rpl s2 ugm"
+    ],
+    "keywords": [
+      "rpl",
+      "rekognisi",
+      "pengalaman",
+      "kerja",
+      "magister",
+      "pascasarjana"
+    ],
+    "answer": "UGM menyelenggarakan rekognisi pembelajaran lampau untuk beberapa program, termasuk program magister dan magister terapan. Calon mahasiswa RPL program magister atau magister terapan harus memenuhi ketentuan pendidikan sebelumnya dan pengalaman yang relevan. Fakultas atau sekolah dapat menetapkan persyaratan khusus sepanjang tidak bertentangan dengan peraturan universitas.",
+    "contact": "Unit admisi UGM atau program studi tujuan",
+    "updated_at": "2026-05-15",
+    "source": "Peraturan Rektor UGM Nomor 23 Tahun 2024 tentang Pendidikan",
+    "source_url": "https://hukor.ugm.ac.id/wp-content/uploads/sites/42/download-manager-files/PR-23-2024-PENDIDIKAN-SALINAN-WEB.pdf"
+  },
+  {
+    "id": "data_pribadi_001",
+    "category": "Privasi",
+    "question": "Apakah chatbot boleh meminta NIM, password, atau data pribadi?",
+    "aliases": [
+      "chatbot minta nim",
+      "chatbot minta password",
+      "data pribadi mahasiswa",
+      "keamanan akun ugm",
+      "password simaster"
+    ],
+    "keywords": [
+      "nim",
+      "password",
+      "data",
+      "pribadi",
+      "akun",
+      "simaster"
+    ],
+    "answer": "Chatbot ini tidak boleh meminta password, token, atau data pribadi sensitif. Untuk pertanyaan yang membutuhkan status personal seperti tagihan UKT, nilai, IPK, status KRS, atau status kelulusan, mahasiswa harus mengecek SIMASTER atau menghubungi unit resmi. Jangan mengirim password atau token ke chatbot.",
+    "contact": "Pengelola program studi atau layanan resmi UGM",
+    "updated_at": "2026-05-15",
+    "source": "Prinsip keamanan MVP chatbot akademik",
+    "source_url": "https://pasca.ugm.ac.id/"
+  }
+]

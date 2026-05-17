@@ -1,0 +1,6 @@
+.claude/
+colabchat_logs.jsonl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
